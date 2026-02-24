@@ -1,2 +1,1 @@
-i am divya 
-i am from trical
+print("I am Divya")
