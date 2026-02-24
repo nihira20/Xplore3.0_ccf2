@@ -45,6 +45,7 @@ Edit the files you want to change.
 
 Save the files.
 
+Changes
 ---
 
 ## 5. Add and Commit Changes
